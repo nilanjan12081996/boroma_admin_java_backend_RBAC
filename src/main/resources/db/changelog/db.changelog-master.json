@@ -167,6 +167,12 @@
         "file": "migrations/booking/03_booking_passanger_list.json",
         "relativeToChangelogFile": true
       }
+    },
+    {
+      "include": {
+        "file": "migrations/driver/03_driver_assign.json",
+        "relativeToChangelogFile": true
+      }
     }
   ]
 }
