@@ -173,6 +173,12 @@
         "file": "migrations/driver/03_driver_assign.json",
         "relativeToChangelogFile": true
       }
+    },
+    {
+      "include": {
+        "file": "migrations/company_operator_admin/02_company_operator_admin_map.json",
+        "relativeToChangelogFile": true
+      }
     }
   ]
 }

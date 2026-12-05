@@ -116,6 +116,31 @@
           }
         ]
       }
+    },
+    {
+      "changeSet": {
+        "id": "booking-3",
+        "author": "skyware",
+        "validCheckSum": "ANY",
+        "changes": [
+          {
+            "addColumn": {
+              "tableName": "booking",
+              "columns": [
+                {
+                  "column": {
+                    "name": "company_id",
+                    "type": "BIGINT",
+                    "constraints": {
+                      "nullable": false
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }
