@@ -179,6 +179,12 @@
         "file": "migrations/company_operator_admin/02_company_operator_admin_map.json",
         "relativeToChangelogFile": true
       }
+    },
+    {
+      "include": {
+        "file": "migrations/company_reserve_cars/01_company_reserve_cars.json",
+        "relativeToChangelogFile": true
+      }
     }
   ]
 }
