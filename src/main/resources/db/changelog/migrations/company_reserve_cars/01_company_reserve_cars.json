@@ -77,6 +77,40 @@
           }
         ]
       }
+    },
+    {
+      "changeSet": {
+        "id": "company-reserve-cars-2",
+        "author": "skyware",
+        "validCheckSum": "ANY",
+        "preConditions": [
+          {
+            "onFail": "MARK_RAN",
+            "not": {
+              "columnExists": {
+                "tableName": "company_reserve_cars",
+                "columnName": "driver_id"
+              }
+            }
+          }
+        ],
+        "changes": [
+          {
+            "addColumn": {
+              "tableName": "company_reserve_cars",
+              "columns": [
+                {
+                  "column": {
+                    "name": "driver_id",
+                    "type": "BIGINT",
+                    "afterColumn": "transport_id"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }
