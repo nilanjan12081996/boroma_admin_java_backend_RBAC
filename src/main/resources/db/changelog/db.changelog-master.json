@@ -185,6 +185,12 @@
         "file": "migrations/company_reserve_cars/01_company_reserve_cars.json",
         "relativeToChangelogFile": true
       }
+    },
+    {
+      "include": {
+        "file": "migrations/replace_car/01_replace_car.json",
+        "relativeToChangelogFile": true
+      }
     }
   ]
 }
