@@ -111,6 +111,74 @@
           }
         ]
       }
+    },
+    {
+      "changeSet": {
+        "id": "company-reserve-cars-3",
+        "author": "skyware",
+        "validCheckSum": "ANY",
+        "preConditions": [
+          {
+            "onFail": "MARK_RAN",
+            "not": {
+              "columnExists": {
+                "tableName": "company_reserve_cars",
+                "columnName": "start_date"
+              }
+            }
+          }
+        ],
+        "changes": [
+          {
+            "addColumn": {
+              "tableName": "company_reserve_cars",
+              "columns": [
+                {
+                  "column": {
+                    "name": "start_date",
+                    "type": "DATE",
+                    "afterColumn": "close_time"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "company-reserve-cars-4",
+        "author": "skyware",
+        "validCheckSum": "ANY",
+        "preConditions": [
+          {
+            "onFail": "MARK_RAN",
+            "not": {
+              "columnExists": {
+                "tableName": "company_reserve_cars",
+                "columnName": "end_date"
+              }
+            }
+          }
+        ],
+        "changes": [
+          {
+            "addColumn": {
+              "tableName": "company_reserve_cars",
+              "columns": [
+                {
+                  "column": {
+                    "name": "end_date",
+                    "type": "DATE",
+                    "afterColumn": "start_date"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }
