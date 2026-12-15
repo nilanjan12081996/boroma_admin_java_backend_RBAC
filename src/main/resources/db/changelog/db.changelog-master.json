@@ -191,6 +191,12 @@
         "file": "migrations/replace_car/01_replace_car.json",
         "relativeToChangelogFile": true
       }
+    },
+    {
+      "include": {
+        "file": "migrations/replace_driver/01_replace_driver.json",
+        "relativeToChangelogFile": true
+      }
     }
   ]
 }
