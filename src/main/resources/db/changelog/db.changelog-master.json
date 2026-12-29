@@ -197,6 +197,18 @@
         "file": "migrations/replace_driver/01_replace_driver.json",
         "relativeToChangelogFile": true
       }
+    },
+    {
+      "include": {
+        "file": "migrations/company_booking_rates/01_company_booking_rates.json",
+        "relativeToChangelogFile": true
+      }
+    },
+    {
+      "include": {
+        "file": "migrations/company_booking_month_rates/01_company_booking_month_rates.json",
+        "relativeToChangelogFile": true
+      }
     }
   ]
 }
